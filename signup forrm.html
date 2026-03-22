@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up Form</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color:#290f3d;
+        }
+        .container{
+            width:320px;
+            margin:80px auto;
+            background:white;
+            padding:20px;
+            border-radius:8px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+        input{
+            width:100%;
+            padding:8px;
+            margin:8px 0;
+        }
+        .skills{
+            margin:8px 0;
+        }
+        button{
+            width:100%;
+            padding:10px;
+            background:#4CAF50;
+            color:white;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+        button:hover{
+            background:#45a049;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Sign Up</h2>
+    <form>
+
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter password" required>
+
+        <label>Confirm Password</label>
+        <input type="password" placeholder="Confirm password" required>
+
+        <label>Date of Birth</label>
+        <input type="date" required>
+
+        <label>Skills</label>
+        <div class="skills">
+            <input type="checkbox" name="skills" value="HTML"> HTML<br>
+            <input type="checkbox" name="skills" value="CSS"> CSS<br>
+            <input type="checkbox" name="skills" value="JavaScript"> JavaScript<br>
+            <input type="checkbox" name="skills" value="Python"> Python
+        </div>
+
+        <tr>
+            <td>Country</td>
+            <select name="Country">
+                <option value="">select your country</option>
+                <option value="india"selected>india</option>
+                <option value="usa">usa</option>
+                <option value="uk">uk</option>
+                <option value="uae">uae</option>
+                <option value=other">other</option>
+                </select>
+            </td>
+
+
+        </tr>
+
+        <button type="submit">Sign Up</button>
+
+    </form>
+</div>
+
+</body>
+</html>
